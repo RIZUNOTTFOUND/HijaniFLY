@@ -1,0 +1,80 @@
+‎<!DOCTYPE html>
+‎<html lang="en">
+‎<head>
+‎    <meta charset="UTF-8">
+‎    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+‎    <title>Flappy Bee Clone</title>
+‎    <!-- Load Inter font from Google Fonts --><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+‎    <!-- Tone.js for sound effects and music --><script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+‎    <style>
+‎        /* Base styling for the whole page */
+‎        body {
+‎            font-family: 'Inter', sans-serif;
+‎            display: flex;
+‎            justify-content: center;
+‎            align-items: center;
+‎            min-height: 100vh;
+‎            margin: 0;
+‎            background-color: #1a1a1a;
+‎            color: #fff;
+‎            overflow: hidden; 
+‎        }
+‎        
+‎        /* Container for the game canvas and info */
+‎        #game-container {
+‎            position: relative;
+‎            /* Match the canvas size for a perfect fit */
+‎            width: 320px; 
+‎            height: 568px;
+‎            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+‎            border-radius: 12px;
+‎            overflow: hidden;
+‎            background-color: #61b1e1; 
+‎        }
+‎
+‎        /* The game canvas */
+‎        #gameCanvas {
+‎            display: block;
+‎            touch-action: manipulation; 
+‎        }
+‎
+‎        /* Game Start/End Overlay */
+‎        #overlay {
+‎            position: absolute;
+‎            top: 0;
+‎            left: 0;
+‎            width: 100%;
+‎            height: 100%;
+‎            display: flex;
+‎            flex-direction: column;
+‎            justify-content: center;
+‎            align-items: center;
+‎            background-color: rgba(0, 0, 0, 0.6);
+‎            backdrop-filter: blur(2px);
+‎            z-index: 10;
+‎            transition: opacity 0.3s;
+‎            pointer-events: all;
+‎            border-radius: 12px;
+‎            text-align: center;
+‎        }
+‎
+‎        /* Hidden state for overlay */
+‎        .hidden {
+‎            opacity: 0;
+‎            pointer-events: none;
+‎        }
+‎
+‎        /* Custom Button Styling */
+‎        button {
+‎            padding: 12px 30px;
+‎            margin-top: 20px;
+‎            font-size: 1.25rem;
+‎            font-weight: 700;
+‎            color: white;
+‎            background: linear-gradient(145deg, #ff6b6b, #ee5253); 
+‎            border: 3px solid #c0392b;
+‎            border-radius: 8px;
+‎            cursor: pointer;
+‎            box-shadow: 0 4px 0 #c0392b, 0 8px
+‎
+‎
